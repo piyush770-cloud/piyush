@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Robotics Project</title>
+<style>
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+header{
+background:#222;
+color:white;
+padding:15px;
+}
+section{
+margin:20px;
+padding:20px;
+background:white;
+border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Robotics Project</h1>
+<p>Floor Cleaning Robot (IoT Based)</p>
+</header>
+
+<section>
+<h2>About Project</h2>
+<p>This robot can clean the floor automatically using sensors and motors.</p>
+</section>
+
+<section>
+<h2>Components Used</h2>
+<ul>
+<li>Arduino</li>
+<li>Motor Driver</li>
+<li>Ultrasonic Sensor</li>
+<li>Battery</li>
+</ul>
+</section>
+
+<section>
+<h2>Project Demo</h2>
+<p>Video and images of robot working.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: yourname@gmail.com</p>
+</section>
+
+</body>
+</html>
